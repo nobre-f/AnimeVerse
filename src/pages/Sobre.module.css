@@ -1,0 +1,61 @@
+.container {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.cardSobre {
+    background-color: #1a1a1a;
+    padding: 36px 24px;
+    border-radius: 12px;
+    border-left: 4px solid #8a2be2;
+    margin-bottom: 36px;
+    text-align: left;
+}
+
+.cardSobre h1 {
+    color: #9d4edd;
+    margin-bottom: 14px;
+    font-size: 2rem;
+}
+
+.cardSobre p {
+    color: #e0e0e0;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.tecnologias h2 {
+    color: #9d4edd;
+    margin-bottom: 24px;
+    font-size: 1.6rem;
+}
+
+.listaTech {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.itemTech {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-bottom: 3px solid #8a2be2;
+    border-radius: 8px;
+    padding: 20px;
+    width: 280px;
+    text-align: left;
+}
+
+.itemTech h3 {
+    color: #9d4edd;
+    margin-bottom: 8px;
+}
+
+.itemTech p {
+    color: #cccccc;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}

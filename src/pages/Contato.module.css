@@ -1,0 +1,50 @@
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.cabecalho {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.cabecalho h1 {
+    color: #9d4edd;
+    margin-bottom: 8px;
+}
+
+.formulario {
+    background-color: #1a1a1a;
+    padding: 25px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo input,
+.campo textarea {
+    background-color: #0d0d0d;
+    border: 1px solid #333;
+    border-radius: 6px;
+    padding: 10px;
+    color: #ffffff;
+    font-family: Arial;
+}
+
+.botao {
+    background-color: #8a2be2;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
